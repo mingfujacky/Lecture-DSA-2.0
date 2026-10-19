@@ -71,6 +71,7 @@ Queue follows FIFO rule, we design its interface with only two methods:
     
 # (LeetCode 232) Implement Queue using Stacks
 ![bg right:60% w:90%](https://hetalrachh.home.blog/wp-content/uploads/2020/04/queue-using-two-stacks.png)
+[code/ch07_queue_by_stack.py](code/ch07_queue_by_stack.py)
 
 # Recap
 - A queue is a container that adheres to the FIFO policy
