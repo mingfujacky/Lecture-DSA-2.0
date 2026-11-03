@@ -255,7 +255,7 @@ def _highest_priority_child_index(self, index):
     <img src="asset/image/heap_heapify_3.png">
 </div>
 
-# Implement Heap Heapipy
+# Implement Heap Heapify
 Takes O(n) comparison and assignments
 
 ```python
@@ -278,6 +278,21 @@ $$\text{Parent Index} = \lfloor ((n-1) - 1) / 2 \rfloor = \lfloor (n/2) - 1 \rfl
 
 - The First Leaf: Since the last internal node is $\lfloor (n/2) - 1 \rfloor$, the very next node in the array must be the first node that has no children.
 $$\text{First Leaf Index} = \lfloor n/2 \rfloor$$
+
+# Estimation of Heapify Complexity
+- Push down each internal node starting from the last one up to the root.
+- Each push down takes O(log n) time in the worst case.
+- However, most nodes are near the bottom of the tree and require fewer comparisons.
+- By summing the work done at each level, the total complexity is O(n).
+- Take a heap with 15 nodes (4 levels): n × (0 * 1/2 + 1 * 1/4 + 2 * 1/8 + 3 * 1/16)
+
+|Level|	Nodes|	Max moves each|	Total|
+|---|---|---|---|
+|3 / leaves|	8|	0|	0|
+|2|	4|	1|	4|
+|1|	2|	2|	4|
+|0|	1|	3|	3|
+
 
 # Design 'Find the k Largest Entries'
 ![bg right:50% w:90%](asset/image/heap_find_k_largest_num.png)
