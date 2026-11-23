@@ -81,7 +81,6 @@ style: |
 # Real-World Applications
 - Social Networks: Suggesting friends based on mutual connections.
 - Google Maps: Finding the shortest path between two locations.
-- Recommendation Engines: Linking products to users based on purchase history.
 - Web Crawling: Following links from one page to another to index the internet.
 
 # Design Graph Vertex
@@ -96,7 +95,7 @@ class Vertex:
         self._adjacency_list = ??
 
     def __eq__(self, other):
-            return self._key == other._key
+        return self._key == other._key
     
     def add_edge_to(self, destination_vertex):
         if self.has_edge_to(destination_vertex):
@@ -173,6 +172,9 @@ def delete_edge(self, key1, key2):
     - Check all its unvisited neighbors.
     - Mark each neighbor as visited and enqueue them.
 
+# Illustration of BFS
+[![Graph BFS](https://i.ytimg.com/vi/m1_0UlIFnLs/hqdefault.jpg)](https://youtu.be/m1_0UlIFnLs?si=RzZFmM9tcJBoi_nK)
+
 # Graph Traversal Algorithms - DFS
 > DFS explores as far as possible along each branch before backtracking. 
 - Data structure: uses a stack (can be implemented using recursion).
@@ -182,6 +184,9 @@ def delete_edge(self, key1, key2):
   - Look at all unvisited neighbors of the current node.
   - Pick one neighbor and immediately jump into it (recursive call) to explore its branch.
   - If a node has no more unvisited neighbors, backtrack to the previous node and continue.    
+
+# Illustration of DFS
+[![Graph DFS](https://i.ytimg.com/vi/84jNzUOY78c/hqdefault.jpg)](https://youtu.be/84jNzUOY78c?si=6BrNyjxAGpaqFOUI)
 
 # Illustration of Graph BFS and DFS Algorithms
 [![Graph BFS and DFS](https://i.ytimg.com/vi/oLtvUWpAnTQ/hqdefault.jpg)](https://youtu.be/oLtvUWpAnTQ?si=BdpymJoCxagULYy2) 
@@ -199,6 +204,9 @@ def delete_edge(self, key1, key2):
 
 [code/ch11_graph_bfs_simple.py](code/ch11_graph_bfs_simple.py)
 [code/ch11_graph_dfs_simple.py](code/ch11_graph_dfs_simple.py)
+
+# How Do You Decide to Clean Roads?
+[![How Do You Decide to Clean Roads?](https://i.ytimg.com/vi/Yldkh0aOEcg/hqdefault.jpg)](https://youtu.be/Yldkh0aOEcg?si=WrA1P-kPIAiby8oj)
 
 # Minimum Cost Spanning Tree (MCST)
 > A Minimal Cost Spanning Tree (MCST)or Minimum Spanning Tree (MST), is a subset of the edges of a connected, weighted, undirected graph that connects all vertices together, without any cycles and with the minimum possible total edge weight.
