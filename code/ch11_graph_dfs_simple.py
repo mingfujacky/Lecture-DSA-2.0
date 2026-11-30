@@ -13,7 +13,6 @@ def DFS(graph, s):
     stack.append(s)
     seen = set()
     seen.add(s)
-    parent = {s: None}
 
     while len(stack) > 0:
         vertex = stack.pop()  # DFS uses stack (LIFO), so we pop from the end
@@ -22,10 +21,7 @@ def DFS(graph, s):
             if w not in seen:
                 stack.append(w)
                 seen.add(w)
-                parent[w] = vertex
         print(vertex)
-    return parent
 
 
-parent = DFS(graph, "A")
-print(parent)
+DFS(graph, "A")

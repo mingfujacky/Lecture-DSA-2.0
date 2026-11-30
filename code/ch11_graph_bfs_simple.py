@@ -13,7 +13,6 @@ def BFS(graph, s):
     queue.append(s)
     seen = set()
     seen.add(s)
-    parent = {s: None}
 
     while len(queue) > 0:
         vertex = queue.pop(0)
@@ -22,10 +21,6 @@ def BFS(graph, s):
             if w not in seen:
                 queue.append(w)
                 seen.add(w)
-                parent[w] = vertex
         print(vertex)
-    return parent
 
-
-parent = BFS(graph, "A")
-print(parent)
+BFS(graph, "E")

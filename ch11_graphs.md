@@ -191,21 +191,14 @@ def delete_edge(self, key1, key2):
 # Illustration of Graph BFS and DFS Algorithms
 [![Graph BFS and DFS](https://i.ytimg.com/vi/oLtvUWpAnTQ/hqdefault.jpg)](https://youtu.be/oLtvUWpAnTQ?si=BdpymJoCxagULYy2) 
 
-# Implement Graph BFS Algorithm
-[ch11_graph_bfs.py](code/ch11_graph_bfs.py)
-![w:500 Input graph](asset/image/graph_bfs_input.png)
-
-# Implement Graph DFS Algorithm
-[ch11_graph_dfs.py](code/ch11_graph_dfs.py)
-![w:500 Input graph](asset/image/graph_dfs_input.png)
-
 # Lab of Graph BFS and DFS
 [![Lab of Graph BFS and DFS](https://i.ytimg.com/vi/bD8RT0ub--0/hqdefault.jpg)](https://youtu.be/bD8RT0ub--0?si=KCJYRHDYnxRh_epA) 
 
 [code/ch11_graph_bfs_simple.py](code/ch11_graph_bfs_simple.py)
 [code/ch11_graph_dfs_simple.py](code/ch11_graph_dfs_simple.py)
 
-# How Do You Decide to Clean Roads?
+# How Do You Decide to Clean Roads? 
+> By Minimum Cost Spanning Tree (MCST)
 [![How Do You Decide to Clean Roads?](https://i.ytimg.com/vi/Yldkh0aOEcg/hqdefault.jpg)](https://youtu.be/Yldkh0aOEcg?si=WrA1P-kPIAiby8oj)
 
 # Minimum Cost Spanning Tree (MCST)
@@ -264,3 +257,12 @@ def delete_edge(self, key1, key2):
 - Minimum Cost Spanning Tree (MCST) can be found using Kruskal's algorithm.
 - Dijkstra's algorithm efficiently finds the shortest path from a source node to all other nodes in a graph with non-negative edge weights.
 
+# Backup
+
+# Implement Graph BFS Algorithm
+[ch11_graph_bfs.py](code/ch11_graph_bfs.py)
+![w:500 Input graph](asset/image/graph_bfs_input.png)
+
+# Implement Graph DFS Algorithm
+[ch11_graph_dfs.py](code/ch11_graph_dfs.py)
+![w:500 Input graph](asset/image/graph_dfs_input.png)
